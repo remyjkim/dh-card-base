@@ -1,0 +1,27 @@
+{
+  "name": "@remyjkim/dh-card-base",
+  "version": "0.1.0",
+  "description": "Personal base card bundling the 12 current-lane Darwinian Harness skills.",
+  "skills": {
+    "include": [
+      "bootstrap-project",
+      "apply-harness-card",
+      "author-harness-card",
+      "install-harness-project",
+      "inspect-harness",
+      "materialize-harness",
+      "manage-harness-library",
+      "repair-harness",
+      "manage-defaults",
+      "recommend-harness",
+      "share-harness-card",
+      "support-harness"
+    ]
+  },
+  "license": "Apache-2.0",
+  "harness": {
+    "minVersion": "0.1.0"
+  },
+  "stability": "experimental",
+  "lastValidatedWith": "0.1.0"
+}
